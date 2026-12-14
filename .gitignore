@@ -4,3 +4,4 @@
 /settings.ini
 /zapret.log
 /zapret/lists/*.backup
+/dns-backup.txt

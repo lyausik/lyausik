@@ -2,11 +2,11 @@
 
 Портативный лаунчер для **Windows 10 и 11 x64**. Собирает управление Zapret 2, Telegram-прокси и профилями Xray в одном окне. Подбор стратегии, запуск и остановка компонентов, игровые пресеты и диагностика доступны прямо из интерфейса.
 
-**[Скачать ZIP для Windows x64](https://github.com/lyausik/lyausik/releases/download/v1.1/seyfertio-Zapret-v1.1-windows-x64.zip)** · [Релиз v1.1 и SHA-256](https://github.com/lyausik/lyausik/releases/tag/v1.1) · [Сообщить о проблеме](https://github.com/lyausik/lyausik/issues/new)
+**[Скачать ZIP для Windows x64](https://github.com/lyausik/lyausik/releases/download/v1.2/seyfertio-Zapret-v1.2-windows-x64.zip)** · [Релиз v1.2 и SHA-256](https://github.com/lyausik/lyausik/releases/tag/v1.2) · [Сообщить о проблеме](https://github.com/lyausik/lyausik/issues/new)
 
 ## Быстрый старт
 
-1. Скачайте `seyfertio-Zapret-v1.1-windows-x64.zip` и распакуйте архив целиком в локальную папку без кириллицы и синхронизации, например `C:\seyfertio-Zapret`. Оставьте папки `zapret/` и `tools/` рядом с `ZapretLauncher.exe`.
+1. Скачайте `seyfertio-Zapret-v1.2-windows-x64.zip` и распакуйте архив целиком в локальную папку без кириллицы и синхронизации, например `C:\seyfertio-Zapret`. Оставьте папки `zapret/` и `tools/` рядом с `ZapretLauncher.exe`.
 2. Запустите `ZapretLauncher.exe` из распакованной папки. Windows запросит права администратора для работы с сетевым драйвером и системными настройками.
 3. Откройте **Обход** и нажмите **Подобрать**, чтобы проверить стратегии, или выберите стратегию вручную и включите её основной кнопкой. Проверьте нужный сайт или приложение.
 
