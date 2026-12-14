@@ -1,3 +1,0 @@
-# lyausik
-# lyausik
-# main-project
